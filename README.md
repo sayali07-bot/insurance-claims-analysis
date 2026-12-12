@@ -53,8 +53,6 @@ insurance-claims-analysis/
 1. Run `notebooks/01_cleaning.ipynb` to create the cleaned dataset.
 2. Load `data/cleaned/insurance_clean.csv` into MySQL as a table named `claims` and run `sql/analysis_queries.sql`.
 3. Open `dashboard/insurance_claims_dashboard.pbix` in Power BI Desktop to explore the dashboard.
-4. copy and paste link into browser to see web dashboard 
-file:///C:/Users/SAYALI/Documents/Insurance%20Claims%20Risk%20and%20Fraud%20Analysis/docs/index.html
 
 ## Author
 Sayali Dabade | [LinkedIn](https://linkedin.com/in/sayali-dabade-138680231) | [GitHub](https://github.com/sayali07-bot)
