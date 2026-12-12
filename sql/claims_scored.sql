@@ -100,9 +100,7 @@ ORDER BY incident_month;
 
 CREATE OR REPLACE VIEW claims_scored AS 
 SELECT s.*,
-		CASE WHEN s.risk_score >= 4 THEN 'High'
-			 WHEN s.risk_score >= 2 THEN 'Medium'
-             ELSE 'Low' END AS risk_band
+       CASE WHEN s.risk_score >= 2 THEN 'High' ELSE 'Low' END AS risk_band
 FROM (
 	SELECT c.*,
 			( CASE WHEN c.incident_severity = "Major Damage" THEN 2
@@ -149,6 +147,8 @@ FROM claims_scored
 WHERE claim_id > 700
 GROUP BY risk_band
 ORDER BY FIELD(risk_band, 'High', 'Medium', 'Low');
+
+
 
 SELECT * FROM claims_scored;
 
